@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.mp3
+*.m4a
+*.webm
+*.mp4
+*.part
+chunks_manifest.txt
