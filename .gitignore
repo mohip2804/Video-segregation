@@ -1,0 +1,11 @@
+# downloaded media and generated chunks
+_source.*
+*.m4a
+*.mp3
+*.mp4
+*.webm
+*.part
+
+__pycache__/
+*.pyc
+.venv/
